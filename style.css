@@ -1,0 +1,207 @@
+/* ==========================================================================
+   RESET & PALET WARNA RASMI PSG
+   Biru Gelap: #001C3F | Merah: #DA0812 | Putih: #FFFFFF
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Memastikan padding tidak merosakkan susun atur elemen */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9; /* Warna latar belakang lembut untuk web */
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   HEADER & NAVIGATION
+   ========================================================================== */
+
+header {
+    background-color: #001C3F; /* Biru Gelap PSG */
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 10px;
+    border-bottom: 5px solid #DA0812; /* Garisan hiasan berwarna Merah PSG */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+nav {
+    background-color: #111111; /* Latar belakang menu hitam/gelap */
+    text-align: center;
+    position: sticky; /* Menu melekat di atas apabila diskrol */
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-weight: bold;
+    transition: 0.3s ease; /* Kesan animasi lancar semasa hover */
+}
+
+/* Kesan apabila tetikus lalu (hover) dan menu aktif */
+nav a:hover, nav a.active {
+    background-color: #DA0812; /* Tukar ke Merah PSG */
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   MAIN CONTENT CONTAINER
+   ========================================================================== */
+
+main {
+    max-width: 1100px; /* Lebar maksimum kandungan tengah */
+    margin: 20px auto; /* Memusatkan kandungan ke tengah skrin */
+    padding: 20px;
+    min-height: 70px; /* Memastikan ruang mencukupi antara header & footer */
+}
+
+.hero-section {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Kesan bayang lembut */
+    margin-bottom: 20px;
+    border-left: 5px solid #001C3F;
+}
+
+.content-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.content-section h3 {
+    color: #001C3F;
+    margin-bottom: 15px;
+}
+
+/* ==========================================================================
+   SQUAD PAGE: GRID & CARD SYSTEM (RESPONSIVE)
+   ========================================================================== */
+
+.player-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); /* Responsif auto-susun mengikut saiz skrin */
+    gap: 20px; /* Jarak antara kad pemain */
+    margin-top: 20px;
+}
+
+.player-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-top: 4px solid #001C3F;
+    transition: transform 0.2s;
+}
+
+/* Kesan angkat sedikit kad apabila tetikus diletakkan di atas kad pemain */
+.player-card:hover {
+    transform: translateY(-5px);
+    border-top: 4px solid #DA0812;
+}
+
+.player-img-placeholder {
+    width: 80px;
+    height: 80px;
+    background-color: #001C3F;
+    color: #ffffff;
+    border-radius: 50%; /* Menjadikan bentuk bulatan */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.position {
+    color: #DA0812;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+/* ==========================================================================
+   CONTACT PAGE: REKA BENTUK BORANG
+   ========================================================================== */
+
+.form-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 0 auto; /* Memusatkan borang ke tengah halaman */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #001C3F;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+/* Fokus input apabila diklik */
+.form-group input:focus, .form-group select:focus {
+    outline: none;
+    border-color: #001C3F;
+}
+
+.btn-submit {
+    background-color: #DA0812; /* Merah PSG */
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #001C3F; /* Tukar ke Biru Gelap apabila dihover */
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+
+footer {
+    background-color: #001C3F;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+    border-top: 4px solid #DA0812;
+}
